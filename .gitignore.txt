@@ -1,0 +1,23 @@
+# Ignore NetBeans build files
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbsupport/
+nbactions.xml
+nb-configuration.xml
+
+# Ignore compiled class files
+*.class
+
+# Ignore libraries and external jars (optional if you can re-add them later)
+lib/
+
+# Ignore IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Ignore temporary or backup files
+*.log
+*.bak
